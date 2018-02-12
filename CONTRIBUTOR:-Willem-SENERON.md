@@ -4,6 +4,6 @@ After an unknown academic career in Martinique, he finally moved to Montpellier 
 He worked side by side with Florian Pascual and Renaud Colin on several projects.
 
 He is the only one of the team who is doing studies in IT development instead of data analysis. Known as a versatile developer he remains a good lad LesRevenants can trust in.
-Always calm, the legend says he's got his peaceful habits thanks to a hug drugs consummation.
+Always calm, the legend says he's got his peaceful habits thanks to a huge drugs consummation.
 
 ![Willem SENERON](https://scontent-cdg2-1.xx.fbcdn.net/v/t1.0-9/22089047_10210302876396165_6283336444585084241_n.jpg?oh=2dfa57ba95579863d6b7d4be4c9bb0a6&oe=5AD85FBA)
