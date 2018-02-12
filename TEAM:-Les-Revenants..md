@@ -1,3 +1,3 @@
-Les Revenants is a IT development team that is composed by [Willem Seneron](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Willem-SENERON), [Quentin Monod](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Quentin-MONOD.), [Florian Pascual](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Florian-PASCUAL.) and [Renaud Colin](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Renaud-COLIN.)
+Les Revenants is aN IT development team that is composed by [Willem Seneron](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Willem-SENERON), [Quentin Monod](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Quentin-MONOD.), [Florian Pascual](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Florian-PASCUAL.) and [Renaud Colin](https://github.com/LesRevenants/SLEW/wiki/CONTRIBUTOR:-Renaud-COLIN.)
 
 Les Revenants are the official authors of [SLEW](https://github.com/LesRevenants/SLEW/wiki/SLEW). 
