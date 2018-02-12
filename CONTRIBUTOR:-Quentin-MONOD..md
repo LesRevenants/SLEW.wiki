@@ -3,6 +3,8 @@ Quentin MONOD is a french computer scientist currently studying at the Montpelli
 After a literary bachelor got at the Saint-Affrique high school, he moved to Montpellier, changing his mood and demanding studies in computer sciences at the IUT of Montpellier.
 He easily got the diploma and moved to the university where he grabbed the bachelor's degree and entered in the DECOL Master (mainly about data studies).
 
+Despite a large amount of rage quit in projects, he is still one of the best student in his student year, proving his skills to rage quit at the right time and with the most magnificent manner.
+
 
 ***
 
