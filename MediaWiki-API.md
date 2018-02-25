@@ -14,7 +14,9 @@ The actions we need to perform here is only getting texts from a Wikipedia artic
 Here, are several options : 
 
 _action_ : Parses content and returns parser output.
+
 _page_ : Name of the page we want to extract texts from.
+
 _format_ : HTML by default. We can also get the data formatted in JSON by specifying we want the json format (such as in the exemple).
 
 Here is the result of the HTML request on the built URL : 
