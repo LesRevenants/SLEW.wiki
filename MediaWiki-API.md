@@ -50,4 +50,4 @@ The wisest choice here is to use the Jsoup OpenSource Package.
 Using the MediaWiki API could be interesting to expand our solution and having multiple possibilities with Wikipedia.
 If we only want to extract text, we can use a wget script.
 This will download an HTML version of the Wikipedia page and thus, we will be able to perform parsing.
-Another good ace in the hole is the possibility to extand this solution to multiple information sources and not only Wikipedia.
+Another good ace in the hole is the possibility to expand this solution to multiple information sources and not only Wikipedia.
