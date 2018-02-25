@@ -1,5 +1,5 @@
 During our project, we had to dig texts out of targeted Wikipedia articles.
-In order to do that, using MediaWiki API is a good tool.
+In order to do that, using MediaWiki API is a good choice.
 
 The MediaWiki action API is a web service that provides convenient access to wiki features, data, and meta-data over HTTP, via a URL usually at api.php. Clients request particular "actions" by specifying an action parameter, mainly action=query to get information. It was known as the MediaWiki API, but there are now other web APIs available that connect to MediaWiki such as RESTBase and the Wikidata query service.
 
